@@ -1,0 +1,6 @@
+{
+  "name": "Hampers 4 You | Custom Crafts by Tasdiqa",
+  "description": "Premium handcrafted wedding trays, custom gift hampers, designer abayas, and organic henna cones from Srinagar, Jammu and Kashmir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
